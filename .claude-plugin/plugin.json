@@ -1,0 +1,19 @@
+{
+  "name": "dev-team",
+  "version": "1.0.0",
+  "description": "Full dev-team: 6 advisory agents, 3 skills (brainstorm-feature, consult-team, setup-team), and 5 action agent templates for bootstrapping new projects via /setup-team.",
+  "author": "sofien_chaouch",
+  "agents": [
+    "agents/code-reviewer.md",
+    "agents/qa-expert.md",
+    "agents/performance-engineer.md",
+    "agents/tech-writer.md",
+    "agents/product-manager.md",
+    "agents/tech-lead.md"
+  ],
+  "skills": [
+    "skills/brainstorm-feature/SKILL.md",
+    "skills/consult-team/SKILL.md",
+    "skills/setup-team/SKILL.md"
+  ]
+}
